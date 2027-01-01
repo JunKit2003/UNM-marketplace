@@ -8,7 +8,7 @@ environment:
 
 dependencies:
   desktop_drop: ^0.8.4
-  dio: ^5.11.1
+  dio: ^5.12.0
   flutter:
     sdk: flutter
   flutter_animate: ^4.5.2
